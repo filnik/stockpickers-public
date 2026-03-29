@@ -1,0 +1,50 @@
+{
+  "equity_units": {
+    "NVDA": 5.0
+  },
+  "equity_cost_basis": {
+    "NVDA": 500.00
+  },
+  "equity_purchase_price_eur": {
+    "NVDA": 100.00
+  },
+  "equity_purchase_price_usd": {
+    "NVDA": 110.00
+  },
+  "gold_units": 0,
+  "gold_cost_basis": 0,
+  "total_invested": 500.00,
+  "gold_sold_cycle": false,
+  "total_taxes_paid": 0,
+  "total_realized_gains": 0,
+  "history": [
+    {
+      "date": "2026-01-15T10:00:00",
+      "type": "BUY",
+      "ticker": "NVDA",
+      "amount": 500.00,
+      "units": 5.0,
+      "price_eur": 100.00,
+      "price_usd": 110.00,
+      "note": "Acquisto iniziale"
+    }
+  ],
+  "last_update": "2026-01-15",
+  "last_review_month": "2026-01",
+  "tickers": {
+    "NVDA": {
+      "name": "NVIDIA Corporation",
+      "isin": "US67066G1040",
+      "buy_type": "momentum"
+    },
+    "MSFT_EXAMPLE": {
+      "name": "Microsoft Corporation (esempio fallen angel)",
+      "isin": "US5949181045",
+      "buy_type": "fallen_angel",
+      "dip_ref": {
+        "high_val": 487.0,
+        "entry_price": 405.0
+      }
+    }
+  }
+}

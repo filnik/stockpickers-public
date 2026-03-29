@@ -1,0 +1,12 @@
+portfolio.json
+portfolio_state.json
+portfolio_state.json.bak
+watchlist.json
+.env
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/memory/
+.claude/settings.json
+.idea/

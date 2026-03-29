@@ -1,0 +1,10 @@
+{
+  "holdings": [
+    {"ticker": "NVDA", "shares": 10, "avg_price": 120.00},
+    {"ticker": "GLD", "shares": 5, "avg_price": 180.00},
+    {"ticker": "AAPL", "shares": 8, "avg_price": 175.00}
+  ],
+  "monthly_budget": 1000,
+  "risk_profile": "balanced",
+  "strategy": "quality"
+}
